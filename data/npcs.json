@@ -1,0 +1,10 @@
+{
+  "_comment": "이름은 모두 임시. color는 임시 초상 사각형 색.",
+  "kang": { "name": "강서장", "role": "경찰서장", "meter": "security", "color": "#4a6fa5" },
+  "oh":   { "name": "오매니저", "role": "마트 매니저", "meter": "supplies", "color": "#b8863b" },
+  "yoon": { "name": "윤연구원", "role": "난방 시설 기술자", "meter": "heating", "color": "#c0504d" },
+  "park": { "name": "박대표", "role": "주민대표", "meter": "morale", "color": "#6a9a58" },
+  "lee":  { "name": "이도현", "role": "마트 창고 일용직", "meter": "", "color": "#7d6aa8" },
+  "han":  { "name": "한중위", "role": "군 연락장교", "meter": "", "color": "#5c6b5a" },
+  "crowd": { "name": "주민들", "role": "", "meter": "", "color": "#666b73" }
+}

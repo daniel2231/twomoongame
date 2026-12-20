@@ -1,0 +1,35 @@
+{
+  "_comment": "밸런스 수치는 모두 여기서 조정한다. 값은 MVP 스펙 v0.1의 임시값.",
+  "days": 5,
+  "population": 120,
+  "meters": {
+    "heating":  { "name": "난방", "initial": 60, "night_change": 0 },
+    "supplies": { "name": "물자", "initial": 60, "night_change": -8 },
+    "security": { "name": "치안", "initial": 55, "night_change": 0 },
+    "morale":   { "name": "민심", "initial": 55, "night_change": 0 }
+  },
+  "meter_order": ["heating", "supplies", "security", "morale"],
+  "meter_max": 100,
+  "temperature": [-18, -22, -25, -31, -27],
+  "cold_wave": [10, 12, 14, 18, 15],
+  "cascade_threshold": 30,
+  "cascades": [
+    { "if_meter": "heating",  "then_meter": "morale",   "change": -5, "text": "추위에 지친 주민들의 불만이 쌓였다." },
+    { "if_meter": "supplies", "then_meter": "security", "change": -5, "text": "배급이 부족해지자 곳곳에서 다툼이 일었다." },
+    { "if_meter": "security", "then_meter": "supplies", "change": -3, "text": "밤사이 창고 몇 곳이 털렸다." }
+  ],
+  "low_morale_lock_threshold": 30,
+  "crisis_recover_value": 15,
+  "crisis_events": {
+    "heating": "C1",
+    "supplies": "C2",
+    "security": "C3",
+    "morale": "C4"
+  },
+  "report_bands": [
+    { "id": "critical", "below": 30 },
+    { "id": "low", "below": 50 },
+    { "id": "ok", "below": 75 },
+    { "id": "high", "below": 101 }
+  ]
+}
